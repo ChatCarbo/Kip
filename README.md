@@ -1,3 +1,5 @@
+Projet archivé. Kip est un projet d'apprentissage, terminé et non maintenu. Son code n'a fait l'objet d'aucun audit de sécurité : ne l'utilisez pas pour stocker vos vrais mots de passe.
+
 <img width="1280" height="512" alt="preview" src="https://github.com/user-attachments/assets/216c8a31-67c5-45c0-be04-1563ac4eec8a" />
 
 # Kip
